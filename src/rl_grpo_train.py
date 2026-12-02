@@ -1,17 +1,3 @@
-# ============================================================
-# rl_grpo_train.py
-#
-# Stage-2 RL fine-tuning for your SMEFT generator
-# Simplified GRPO (Albert-style)
-#
-# Uses:
-#   - your pretrained SMEFTPolicy
-#   - masked generation
-#   - group-relative rewards
-#   - KL regularization to reference model
-#   - Jaccard diversity bonus
-#
-# ============================================================
 
 import torch
 import torch.nn.functional as F
